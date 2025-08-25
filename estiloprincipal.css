@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(242, 212, 239);
+}
+a{
+    color: blue;
+}
+header{
+    background-color: rgb(183, 145, 219);
+    height: 100px;
+    width: 100%;
+}
+body{
+    padding: 0px;
+
+}
+nav{
+    background-color: rgb(215, 153, 244);
+    text-align: center;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    width: 200px;
+    height: 40px;
+    background-color: rgb(229, 102, 255);
+    margin: 10px;
+    padding: 5px;
+}
+div{
+    display: flex;
+}
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
